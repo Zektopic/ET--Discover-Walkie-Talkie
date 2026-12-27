@@ -1,0 +1,63 @@
+** Drc report for walkie-talkie.kicad_pcb **
+** Created on 2026-12-27T14:07:01 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 15 DRC violations **
+[lib_footprint_mismatch]: Footprint 'LQFP-48_7x7mm_P0.5mm' does not match copy in library 'wt'
+    Local override; warning
+    @(119.3500 mm, 87.0500 mm): Footprint U1
+[lib_footprint_mismatch]: Footprint 'QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm' does not match copy in library 'wt'
+    Local override; warning
+    @(139.0500 mm, 74.5500 mm): Footprint U3
+[lib_footprint_mismatch]: Footprint 'SW_Tactile_SPST_Angled_PTS645Vx39-2LFS' does not match copy in library 'wt'
+    Local override; warning
+    @(155.2000 mm, 82.4000 mm): Footprint SW3
+[lib_footprint_mismatch]: Footprint 'TSSOP-8_4.4x3mm_P0.65mm' does not match copy in library 'wt'
+    Local override; warning
+    @(131.2000 mm, 124.0000 mm): Footprint Q3
+[lib_footprint_mismatch]: Footprint 'QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm' does not match copy in library 'wt'
+    Local override; warning
+    @(139.5000 mm, 88.0000 mm): Footprint U2
+[lib_footprint_mismatch]: Footprint 'SW_Tactile_SPST_Angled_PTS645Vx39-2LFS' does not match copy in library 'wt'
+    Local override; warning
+    @(155.2000 mm, 102.0000 mm): Footprint SW5
+[lib_footprint_mismatch]: Footprint 'SW_Tactile_SPST_Angled_PTS645Vx39-2LFS' does not match copy in library 'wt'
+    Local override; warning
+    @(102.8000 mm, 93.0000 mm): Footprint SW2
+[lib_footprint_mismatch]: Footprint 'JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical' does not match copy in library 'wt'
+    Local override; warning
+    @(102.9000 mm, 117.6000 mm): Footprint J3
+[lib_footprint_mismatch]: Footprint 'SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm' does not match copy in library 'wt'
+    Local override; warning
+    @(130.1000 mm, 132.4000 mm): Footprint U6
+[lib_footprint_mismatch]: Footprint 'SW_Slide_SPDT_Angled_CK_OS102011MA1Q' does not match copy in library 'wt'
+    Local override; warning
+    @(155.6000 mm, 75.6000 mm): Footprint SW1
+[lib_footprint_mismatch]: Footprint 'JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical' does not match copy in library 'wt'
+    Local override; warning
+    @(152.4000 mm, 112.3000 mm): Footprint J4
+[lib_footprint_mismatch]: Footprint 'TDFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm' does not match copy in library 'wt'
+    Local override; warning
+    @(116.0000 mm, 129.9000 mm): Footprint U4
+[lib_footprint_mismatch]: Footprint 'SOIC-8_3.9x4.9mm_P1.27mm' does not match copy in library 'wt'
+    Local override; warning
+    @(149.4000 mm, 125.4000 mm): Footprint U5
+[lib_footprint_mismatch]: Footprint 'SW_Tactile_SPST_Angled_PTS645Vx39-2LFS' does not match copy in library 'wt'
+    Local override; warning
+    @(155.2000 mm, 92.2000 mm): Footprint SW4
+[lib_footprint_mismatch]: Footprint 'USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal' does not match copy in library 'wt'
+    Local override; warning
+    @(131.6500 mm, 144.7000 mm): Footprint J5
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

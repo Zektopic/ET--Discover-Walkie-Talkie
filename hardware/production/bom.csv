@@ -1,0 +1,96 @@
+Reference,Value,Footprint,Manufacturer,MPN,LCSC,Fit for,Description,Qty
+"C1,C2,C3,C4,C6,C8",100nF,C_0402_1005Metric,,,,Bare MCU,Ceramic capacitor 100nF 16 V X7R 0402,6
+C5,1uF,C_0402_1005Metric,,,,Bare MCU,Ceramic capacitor 1uF 10 V X5R 0402,1
+C7,10uF,C_0603_1608Metric,,,,Bare MCU,Ceramic capacitor 10uF 10 V X5R 0603,1
+"C9,C10",18pF,C_0402_1005Metric,,,,Bare MCU,Ceramic capacitor 18pF 50 V C0G 0402,2
+C11,33nF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 33nF 16 V X7R 0402,1
+C12,1nF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 1nF 50 V X7R 0402,1
+C13,10nF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 10nF 50 V X7R 0402,1
+C14,2.2nF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 2.2nF 50 V X7R 0402,1
+C15,4.7pF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 4.7pF 50 V C0G 0.25pF 0402,1
+C16,1.5pF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 1.5pF 50 V C0G 0.1pF 0402,1
+C17,1.0pF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 1.0pF 50 V C0G 0.1pF 0402,1
+"C18,C19",22pF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 22pF 50 V C0G 0402,2
+C20,100nF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 100nF 16 V X7R 0402,1
+C21,1uF,C_0402_1005Metric,,,,Bare radio,Ceramic capacitor 1uF 10 V X5R 0402,1
+C24,4.7uF,C_0603_1608Metric,,,,Bare radio,Ceramic capacitor 4.7uF 10 V X5R 0603,1
+"C25,C26",22uF,C_0805_2012Metric,,,,Always,Ceramic capacitor 22uF 10 V X5R 0805,2
+"C27,C36,C45,C50,C51",100nF,C_0402_1005Metric,,,,Always,Ceramic capacitor 100nF 16 V X7R 0402,5
+"C28,C31",100nF,C_0402_1005Metric,,,,Bare microphone,Ceramic capacitor 100nF 16 V X7R 0402,2
+C29,2.2uF,C_0603_1608Metric,,,,Bare microphone,Ceramic capacitor 2.2uF 10 V X5R 0603,1
+C30,470nF,C_0402_1005Metric,,,,Bare microphone,Ceramic capacitor 470nF 10 V X5R 0402,1
+C32,1uF,C_0402_1005Metric,,,,Bare microphone,Ceramic capacitor 1uF 10 V X5R 0402,1
+"C33,C34",10nF,C_0402_1005Metric,,,,Always,Ceramic capacitor 10nF 50 V X7R 0402,2
+C35,2.2nF,C_0402_1005Metric,,,,Always,Ceramic capacitor 2.2nF 50 V X7R 0402,1
+C37,100nF,C_0402_1005Metric,,,,Bare amplifier,Ceramic capacitor 100nF 16 V X7R 0402,1
+C38,1uF,C_0402_1005Metric,,,,Bare amplifier,Ceramic capacitor 1uF 10 V X5R 0402,1
+"C39,C46,C47",10uF,C_0603_1608Metric,,,,Always,Ceramic capacitor 10uF 10 V X5R 0603,3
+"C40,C41",220pF,C_0402_1005Metric,,,,Bare amplifier,Ceramic capacitor 220pF 50 V C0G 0402,2
+"C42,C43",10uF,C_0603_1608Metric,,,,Bare charger,"Ceramic capacitor 10uF 10 V X5R 0603,Ceramic capacitor 10uF 16 V X5R 0603",2
+C44,100nF,C_0402_1005Metric,,,,Bare charger,Ceramic capacitor 100nF 16 V X7R 0402,1
+"C48,C49",1uF,C_0402_1005Metric,,,,Always,Ceramic capacitor 1uF 10 V X5R 0402,2
+"D1,D2",SS34,D_SMA,,SS34,,Always,"Schottky diode 40 V 3 A, SMA: USB power path,Schottky diode 40 V 3 A, SMA: blows F1 if the battery is connected backwards",2
+D3,RED,LED_0603_1608Metric,,,,Always,LED red 0603: talking,1
+D4,GREEN,LED_0603_1608Metric,,,,Always,LED green 0603: receiving,1
+D5,RED,LED_0603_1608Metric,,,,Bare charger,LED red 0603: charging,1
+D6,GREEN,LED_0603_1608Metric,,,,Bare charger,LED green 0603: battery full,1
+F1,1.5A PTC,Fuse_1812_4532Metric,Littelfuse,1812L150/12DR,,Always,"Resettable fuse 1.5 A hold, 1812",1
+"FB1,FB2",600R 2A,L_0603_1608Metric,Murata,BLM18KG601SN1D,,Bare amplifier,"Ferrite bead 600 ohm at 100 MHz, 0603",2
+FB3,600R 2A,L_0603_1608Metric,Murata,BLM18KG601SN1D,,Bare MCU,"Ferrite bead 600 ohm at 100 MHz, 0603",1
+J3,BATTERY,JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,JST,B2B-PH-K-S,,Always,"Battery connector, JST PH 2-pin, pin 1 = plus",1
+J4,SPEAKER,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,JST,B2B-XH-A,,Always,"Speaker connector, JST XH 2-pin",1
+J5,USB-C,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,GCT,USB4105-GF-A,,Bare charger,USB-C socket 16 pin,1
+J6,ANTENNA,SMA_BAT_Wireless_BWSMA-KWE-Z001,BAT Wireless,BWSMA-KWE-Z001,C496551,Bare radio,"SMA socket, right angle, through hole",1
+J7,OLED (option),PinHeader_1x04_P2.54mm_Vertical,,,,Always,"Pin header 1x04, 2.54 mm, for an optional I2C display",1
+J8,PROG,PinHeader_2x04_P2.54mm_Vertical,,,,Always,"Pin header 2x04, 2.54 mm: SWD, UART, BOOT0",1
+L1,8.2nH,L_0402_1005Metric,,,,Bare radio,RF inductor 8.2nH 5% 0402,1
+L2,2.7nH,L_0402_1005Metric,,,,Bare radio,RF inductor 2.7nH 5% 0402,1
+L3,3.9nH,L_0402_1005Metric,,,,Bare radio,RF inductor 3.9nH 5% 0402,1
+M1A,Blue Pill left row,PinHeader_1x20_P2.54mm_Vertical,,,,Module MCU,"Pin row for a Blue Pill or WeAct BluePill Plus, 1x20, 2.54 mm",1
+M1B,Blue Pill right row,PinHeader_1x20_P2.54mm_Vertical,,,,Module MCU,"Pin row for a Blue Pill or WeAct BluePill Plus, 1x20, 2.54 mm",1
+M2,nRF24L01+PA+LNA,Module_nRF24L01_PA_LNA,,,,Module radio,"Ready-made nRF24L01+PA+LNA radio module with SMA socket, 2x4 pins",1
+M3,MAX9814 module,Module_MAX9814,Adafruit,1713,,Module microphone,"MAX9814 microphone module, 1x5 pins, 25.4 x 14.1 mm",1
+M4,PAM8302 module,Module_PAM8302,Adafruit,2130,,Module amplifier,"PAM8302A amplifier module, 1x5 pins + 2 outputs, 24.1 x 15.2 mm",1
+M5,TP4056 USB-C module,Module_TP4056_USB-C,,,,Module charger,"TP4056 USB-C charger module with battery protection (6 pads), 28 x 17.2 mm",1
+MK1,Electret 9.7mm,Microphone_Electret_D9.7mm,Same Sky (CUI),CMA-4544PF-W,,Bare microphone,"Electret microphone capsule 9.7 mm, -44 dB",1
+"Q1,Q2",AO3401A,SOT-23,Alpha & Omega Semiconductor,AO3401A,,Always,"P-channel MOSFET 30 V 4 A, SOT-23: battery path, off while USB power is in,P-channel MOSFET 30 V 4 A, SOT-23: main power switch, driven by SW1",2
+Q3,FS8205A,TSSOP-8_4.4x3mm_P0.65mm,,FS8205A,,Bare charger,"Dual N-channel MOSFET for battery protection, TSSOP-8",1
+"R2,R16,R27",10k,R_0402_1005Metric,,,,Always,Resistor 10k 1% 1/16W 0402,3
+"R3,R19,R28,R32,R33",100k,R_0402_1005Metric,,,,Always,Resistor 100k 1% 1/16W 0402,5
+"R4,R5",1k,R_0402_1005Metric,,,,Bare radio,Resistor 1k 1% 1/16W 0402,2
+R6,100k,R_0402_1005Metric,,,,Bare radio,Resistor 100k 1% 1/16W 0402,1
+R7,22k,R_0402_1005Metric,,,,Bare radio,Resistor 22k 1% 1/16W 0402,1
+R8,0,R_0402_1005Metric,,,,Bare radio,Resistor 0 1% 1/16W 0402,1
+R9,150k,R_0402_1005Metric,,,,Bare microphone,Resistor 150k 1% 1/16W 0402,1
+R10,100k,R_0402_1005Metric,,,,Bare microphone,Resistor 100k 1% 1/16W 0402,1
+R11,2.2k,R_0402_1005Metric,,,,Bare microphone,Resistor 2.2k 1% 1/16W 0402,1
+R12,0,R_0402_1005Metric,,,,Always,Resistor 0 1% 1/16W 0402,1
+"R14,R15",2.2k,R_0402_1005Metric,,,,Always,Resistor 2.2k 1% 1/16W 0402,2
+R17,47k,R_0402_1005Metric,,,,Always,Resistor 47k 1% 1/16W 0402,1
+R18,47k,R_0402_1005Metric,,,,Bare amplifier,Resistor 47k 1% 1/16W 0402,1
+R20,2.4k,R_0402_1005Metric,,,,Bare charger,Resistor 2.4k 1% 1/16W 0402,1
+"R21,R22,R24",1k,R_0402_1005Metric,,,,Bare charger,Resistor 1k 1% 1/16W 0402,3
+R23,100,R_0402_1005Metric,,,,Bare charger,Resistor 100 1% 1/16W 0402,1
+"R25,R26",5.1k,R_0402_1005Metric,,,,Bare charger,Resistor 5.1k 1% 1/16W 0402,2
+"R29,R36,R37",4.7k,R_0402_1005Metric,,,,Always,Resistor 4.7k 1% 1/16W 0402,3
+"R30,R31",470k,R_0402_1005Metric,,,,Always,Resistor 470k 1% 1/16W 0402,2
+"R34,R35",1k,R_0402_1005Metric,,,,Always,Resistor 1k 1% 1/16W 0402,2
+R38,10k,R_0402_1005Metric,,,,Bare MCU,Resistor 10k 1% 1/16W 0402,1
+R39,100k,R_0402_1005Metric,,,,Bare MCU,Resistor 100k 1% 1/16W 0402,1
+SW1,POWER,SW_Slide_SPDT_Angled_CK_OS102011MA1Q,C&K,OS102011MA1QN1,,Always,"Slide switch, right angle",1
+SW2,TALK,SW_Tactile_SPST_Angled_PTS645Vx39-2LFS,C&K,PTS645VL39-2 LFS,,Always,Right-angle push switch 6 mm: talk,1
+SW3,VOL+,SW_Tactile_SPST_Angled_PTS645Vx39-2LFS,C&K,PTS645VL39-2 LFS,,Always,Right-angle push switch 6 mm: volume up,1
+SW4,VOL-,SW_Tactile_SPST_Angled_PTS645Vx39-2LFS,C&K,PTS645VL39-2 LFS,,Always,Right-angle push switch 6 mm: volume down,1
+SW5,CH,SW_Tactile_SPST_Angled_PTS645Vx39-2LFS,C&K,PTS645VL39-2 LFS,,Always,Right-angle push switch 6 mm: channel,1
+U1,CH32V203C8T6,LQFP-48_7x7mm_P0.5mm,WCH,CH32V203C8T6,C3001172,Bare MCU,"RISC-V microcontroller LQFP-48, or STM32F103C8T6 on the same pads",1
+U2,nRF24L01P,QFN-20-1EP_4x4mm_P0.5mm_EP2.6x2.6mm,Nordic Semiconductor,NRF24L01P-R,,Bare radio,"2.4 GHz transceiver, QFN-20",1
+U3,RFX2401C,QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm,Skyworks,RFX2401C,C19213,Bare radio,"2.4 GHz power amplifier, receive amplifier and switch, QFN-16",1
+U4,MAX9814,TDFN-14-1EP_3x3mm_P0.4mm_EP1.78x2.35mm,Analog Devices,MAX9814ETD+T,,Bare microphone,"Microphone amplifier with automatic gain, TDFN-14",1
+U5,PAM8302A,SOIC-8_3.9x4.9mm_P1.27mm,Diodes Incorporated,PAM8302AADCR,,Bare amplifier,"Class-D speaker amplifier 2.5 W, SO-8",1
+U6,TP4056,SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.3mm,,TP4056-42-ESOP8,,Bare charger,"Lithium cell charger 4.2 V, ESOP-8",1
+U7,DW01A,SOT-23-6,,DW01A,,Bare charger,"Lithium cell protection, SOT-23-6",1
+U8,AP2112K-3.3,SOT-23-5,Diodes Incorporated,AP2112K-3.3TRG1,,Always,"Regulator 3.3 V 600 mA, SOT-23-5",1
+U9,LP5907-2.8,SOT-23-5,Texas Instruments,LP5907MFX-2.8/NOPB,,Always,"Low-noise regulator 2.8 V 250 mA, SOT-23-5, microphone supply",1
+U10,USBLC6-2SC6,SOT-23-6,STMicroelectronics,USBLC6-2SC6,,Bare charger,"USB static protection, SOT-23-6",1
+Y1,8MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,,,,Bare MCU,"Crystal 8 MHz, load 12 pF, 3225",1
+Y2,16MHz,Crystal_SMD_3225-4Pin_3.2x2.5mm,,,,Bare radio,"Crystal 16 MHz 60 ppm or better, load 12 pF, 3225",1
